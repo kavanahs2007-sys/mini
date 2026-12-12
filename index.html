@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Little Space 🌷</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-header">
+        <div>
+            <h1>My Little Space 🌷</h1>
+            <p>A little corner of my world ♡</p>
+        </div>
+        <div class="date-box" id="today"></div>
+    </header>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h2>My Journal ♡</h2>
+
+            <button class="nav-btn active" data-view="home">🏠 Home</button>
+            <button class="nav-btn" data-view="planner">📝 Daily Planner</button>
+            <button class="nav-btn" data-view="diary">📖 Digital Diary</button>
+            <button class="nav-btn" data-view="habits">🌱 Habit Tracker</button>
+            <button class="nav-btn" data-view="coding">💻 Coding Tracker</button>
+            <button class="nav-btn" data-view="goals">🎯 My Goals</button>
+            <button class="nav-btn" data-view="weekend">🌷 Weekend Recap</button>
+            <button class="nav-btn" data-view="photos">📸 Photo Memories</button>
+
+            <p class="sidebar-note">Made with love ♡</p>
+        </aside>
+
+        <main class="main-content">
+
+            <!-- HOME -->
+            <section class="view active" id="home">
+                <div class="welcome-card">
+                    <h2>Welcome to your little world! 💗</h2>
+                    <p>Every little step counts. Make today beautiful!</p>
+                </div>
+
+                <h2 class="section-heading">Your Little Dashboard ✨</h2>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span>📝</span>
+                        <h3 id="task-count">0</h3>
+                        <p>My Tasks</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>📖</span>
+                        <h3 id="diary-count">0</h3>
+                        <p>Diary Entries</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>💻</span>
+                        <h3 id="coding-count">0</h3>
+                        <p>Coding Logs</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>🎯</span>
+                        <h3 id="goal-count">0</h3>
+                        <p>My Goals</p>
+                    </div>
+                </div>
+
+                <div class="quote-card">
+                    "Bloom at your own pace. 🌸"
+                </div>
+            </section>
+
+            <!-- DAILY PLANNER -->
+            <section class="view" id="planner">
+                <h2>My Daily Planner 📝</h2>
+                <p>Write down your little tasks for today.</p>
+
+                <form id="task-form" class="entry-form">
+                    <input id="task-input" type="text"
+                        placeholder="Add a new task..." required>
+                    <button type="submit">Add Task +</button>
+                </form>
+
+                <ul id="task-list" class="item-list"></ul>
+            </section>
+
+            <!-- DIGITAL DIARY -->
+            <section class="view" id="diary">
+                <h2>My Digital Diary 📖</h2>
+                <p>A safe place to write your thoughts and memories.</p>
+
+                <form id="diary-form" class="entry-form">
+                    <input id="diary-title" type="text"
+                        placeholder="Give your entry a title..." required>
+
+                    <textarea id="diary-text"
+                        placeholder="Dear diary, today..."
+                        required></textarea>
+
+                    <button type="submit">Save My Entry ♡</button>
+                </form>
+
+                <div id="diary-list" class="card-list"></div>
+            </section>
+
+            <!-- HABIT TRACKER -->
+            <section class="view" id="habits">
+                <h2>My Habit Tracker 🌱</h2>
+                <p>Small positive habits, one day at a time.</p>
+
+                <div class="habit-list">
+                    <label><input type="checkbox" class="habit-check"> 📚 Study today</label>
+                    <label><input type="checkbox" class="habit-check"> 💧 Drink enough water</label>
+                    <label><input type="checkbox" class="habit-check"> 💻 Practice coding</label>
+                    <label><input type="checkbox" class="habit-check"> 📖 Read something</label>
+                    <label><input type="checkbox" class="habit-check"> 🌷 Organize my day</label>
+                </div>
+
+                <p id="habit-progress">0 / 5 habits completed</p>
+            </section>
+
+            <!-- CODING TRACKER -->
+            <section class="view" id="coding">
+                <h2>My Coding Journey 💻</h2>
+                <p>Track what you learn and practice.</p>
+
+                <form id="coding-form" class="entry-form">
+                    <input id="coding-topic" type="text"
+                        placeholder="What did you learn today?" required>
+
+                    <textarea id="coding-notes"
+                        placeholder="Write what you practised..."
+                        required></textarea>
+
+                    <button type="submit">Save Coding Log</button>
+                </form>
+
+                <div id="coding-list" class="card-list"></div>
+            </section>
+
+            <!-- GOALS -->
+            <section class="view" id="goals">
+                <h2>My Dreams & Goals 🎯</h2>
+                <p>Little goals lead to beautiful achievements.</p>
+
+                <form id="goal-form" class="entry-form">
+                    <input id="goal-input" type="text"
+                        placeholder="Write a goal..." required>
+
+                    <button type="submit">Add Goal +</button>
+                </form>
+
+                <ul id="goal-list" class="item-list"></ul>
+            </section>
+
+            <!-- WEEKEND RECAP -->
+            <section class="view" id="weekend">
+                <h2>My Weekend Recap 🌷</h2>
+                <p>A little collection of my weekend memories.</p>
+
+                <form id="recap-form" class="entry-form">
+                    <label>Best moment of my weekend</label>
+                    <textarea id="best-moment"
+                        placeholder="My favourite moment was..."></textarea>
+
+                    <label>Movies or K-dramas I watched</label>
+                    <input id="movies" type="text"
+                        placeholder="What did I watch?">
+
+                    <label>Favourite songs 🎵</label>
+                    <input id="songs" type="text"
+                        placeholder="Songs I enjoyed...">
+
+                    <label>Something I learned</label>
+                    <textarea id="learned"
+                        placeholder="This weekend I learned..."></textarea>
+
+                    <label>What made me happy? 💗</label>
+                    <textarea id="happy"
+                        placeholder="Little things that made me happy..."></textarea>
+
+                    <label>My rating for this weekend</label>
+                    <select id="rating">
+                        <option value="5/5">⭐⭐⭐⭐⭐ 5/5</option>
+                        <option value="4/5">⭐⭐⭐⭐ 4/5</option>
+                        <option value="3/5">⭐⭐⭐ 3/5</option>
+                        <option value="2/5">⭐⭐ 2/5</option>
+                        <option value="1/5">⭐ 1/5</option>
+                    </select>
+
+                    <button type="submit">Save My Weekend ♡</button>
+                </form>
+
+                <div id="recap-list" class="card-list"></div>
+            </section>
+            <!-- PHOTO MEMORIES -->
+<section class="view" id="photos">
+    <h2>My Photo Memories 📸</h2>
+    <p>Little moments, forever memories. ♡</p>
+
+    <form id="photo-form" class="entry-form">
+        <label>Select your photo</label>
+        <input
+            type="file"
+            id="photo-file"
+            accept="image/jpeg,image/png,image/webp"
+            required
+        >
+
+        <label>Add a caption</label>
+        <input
+            type="text"
+            id="photo-caption"
+            placeholder="A little memory..."
+        >
+
+        <button type="submit">Add to My Memories ♡</button>
+    </form>
+
+    <div id="photo-gallery" class="photo-gallery"></div>
+</section>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>My Little Space 🌷 | A little world made by me ♡</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

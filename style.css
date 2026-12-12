@@ -1,0 +1,378 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: #fff5fa;
+    color: #59465f;
+}
+
+.top-header {
+    background: linear-gradient(120deg, #f7cde4, #ded3fa);
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.top-header h1 {
+    color: #795681;
+    font-size: 30px;
+}
+
+.top-header p {
+    margin-top: 6px;
+    color: #795681;
+}
+
+.date-box {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 15px;
+    color: #956c9e;
+}
+
+.app-container {
+    display: flex;
+    min-height: 80vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #f0e8ff;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar h2 {
+    color: #89679e;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.nav-btn {
+    border: none;
+    background: #fff9fc;
+    padding: 13px;
+    border-radius: 12px;
+    text-align: left;
+    color: #72547c;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+    background: #e4c9f5;
+    transform: translateX(3px);
+}
+
+.sidebar-note {
+    margin-top: auto;
+    text-align: center;
+    color: #a17da9;
+    padding-top: 25px;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.view {
+    display: none;
+}
+
+.view.active {
+    display: block;
+}
+
+.view h2 {
+    color: #986fa5;
+    margin-bottom: 12px;
+}
+
+.view > p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.welcome-card {
+    background: linear-gradient(120deg, #fbd9e9, #e8dcff);
+    padding: 35px;
+    border-radius: 22px;
+    margin-bottom: 30px;
+}
+
+.welcome-card h2 {
+    color: #805b91;
+    font-size: 25px;
+}
+
+.welcome-card p {
+    margin-top: 10px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.stat-card {
+    background: white;
+    padding: 23px 12px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px #e9d8e7;
+}
+
+.stat-card span {
+    font-size: 28px;
+}
+
+.stat-card h3 {
+    margin: 10px;
+    color: #b47cae;
+    font-size: 25px;
+}
+
+.stat-card p {
+    font-size: 14px;
+}
+
+.quote-card {
+    margin-top: 30px;
+    background: #f1e7ff;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    font-size: 20px;
+    color: #89699a;
+}
+
+.entry-form {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px #efdfeb;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.entry-form input,
+.entry-form textarea,
+.entry-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e5cce7;
+    border-radius: 10px;
+    background: #fffaff;
+    color: #59465f;
+    font: inherit;
+}
+
+.entry-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.entry-form label {
+    font-weight: bold;
+    color: #89699a;
+}
+
+.entry-form button {
+    border: none;
+    background: #dcbce9;
+    padding: 13px;
+    border-radius: 12px;
+    color: #654b70;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.entry-form button:hover {
+    background: #cba5df;
+}
+
+.item-list,
+.card-list {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+.item-list li,
+.saved-card {
+    background: white;
+    padding: 16px;
+    border-radius: 13px;
+    box-shadow: 0 3px 10px #efdfeb;
+    overflow-wrap: anywhere;
+}
+
+.saved-card h3 {
+    color: #986fa5;
+    margin-bottom: 8px;
+}
+
+.saved-card p {
+    white-space: pre-wrap;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.saved-card small {
+    color: #aa8cae;
+}
+
+.delete-btn {
+    background: #f7dce9;
+    border: none;
+    color: #805b76;
+    padding: 7px 12px;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.habit-list {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    display: grid;
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.habit-list label {
+    cursor: pointer;
+}
+
+.habit-list input {
+    accent-color: #ba91d0;
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+#habit-progress {
+    background: #f0e5fc;
+    padding: 15px;
+    border-radius: 12px;
+    color: #805b91;
+}
+
+footer {
+    background: #f0e8ff;
+    text-align: center;
+    padding: 18px;
+    color: #89699a;
+}
+
+@media (max-width: 800px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar h2,
+    .sidebar-note {
+        grid-column: 1 / -1;
+    }
+
+    .sidebar-note {
+        margin-top: 5px;
+    }
+
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .top-header {
+        padding: 20px;
+    }
+
+    .top-header h1 {
+        font-size: 24px;
+    }
+
+    .welcome-card {
+        padding: 22px;
+    }
+}
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px #e9d8e7;
+    transform: rotate(-1deg);
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.photo-card p {
+    text-align: center;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+    color: #89699a;
+}
+
+.photo-card button {
+    display: block;
+    margin: auto;
+}
+
+@media (max-width: 450px) {
+    .photo-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .photo-card img {
+        height: 140px;
+    }
+}
